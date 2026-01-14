@@ -1,0 +1,1 @@
+/Users/admin/it/rust/pancakes/target/debug/pancakes: /Users/admin/it/rust/hello_macro/hello_macro_derive/src/lib.rs /Users/admin/it/rust/hello_macro/src/lib.rs /Users/admin/it/rust/pancakes/src/main.rs

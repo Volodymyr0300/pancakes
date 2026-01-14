@@ -1,0 +1,54 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   0.074521333s  INFO prepare_target{force=false package_id=pancakes v0.1.0 (/Users/admin/it/rust/pancakes) target="pancakes"}: cargo::core::compiler::fingerprint: fingerprint error for pancakes v0.1.0 (/Users/admin/it/rust/pancakes)/Check { test: false }/TargetInner { name: "pancakes", doc: true, ..: with_path("/Users/admin/it/rust/pancakes/src/main.rs", Edition2024) }
+   0.074535000s  INFO prepare_target{force=false package_id=pancakes v0.1.0 (/Users/admin/it/rust/pancakes) target="pancakes"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/admin/it/rust/pancakes/target/debug/.fingerprint/pancakes-afcbd2480f632e37/bin-pancakes`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: std::backtrace::Backtrace::capture
+   2: cargo_util::paths::read_bytes
+   3: cargo_util::paths::read
+   4: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   5: cargo::core::compiler::fingerprint::prepare_target
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: std::rt::lang_start_internal
+  17: _main
+   0.079754375s  INFO prepare_target{force=false package_id=pancakes v0.1.0 (/Users/admin/it/rust/pancakes) target="pancakes"}: cargo::core::compiler::fingerprint: fingerprint error for pancakes v0.1.0 (/Users/admin/it/rust/pancakes)/Check { test: true }/TargetInner { name: "pancakes", doc: true, ..: with_path("/Users/admin/it/rust/pancakes/src/main.rs", Edition2024) }
+   0.079763958s  INFO prepare_target{force=false package_id=pancakes v0.1.0 (/Users/admin/it/rust/pancakes) target="pancakes"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/admin/it/rust/pancakes/target/debug/.fingerprint/pancakes-8bce057f04ebf84a/test-bin-pancakes`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: std::backtrace::Backtrace::capture
+   2: cargo_util::paths::read_bytes
+   3: cargo_util::paths::read
+   4: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   5: cargo::core::compiler::fingerprint::prepare_target
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: std::rt::lang_start_internal
+  17: _main
+    Checking pancakes v0.1.0 (/Users/admin/it/rust/pancakes)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.24s
